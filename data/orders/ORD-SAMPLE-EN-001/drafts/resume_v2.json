@@ -1,0 +1,114 @@
+{
+  "country": "english",
+  "documentType": "resume",
+  "promptVersion": "en-resume-v1.0",
+  "generatedAt": "2026-12-13T06:18:43.298Z",
+  "aiMode": "no_ai",
+  "content": {
+    "fullName": "Nadia Kusuma",
+    "contactLine": "Jakarta, Indonesia | +62 816-4455-6004 | nadia.kusuma.fictional@example.com | linkedin.com/in/nadia-kusuma-fictional",
+    "summary": "Backend Software Engineer with 4+ years building high-throughput TypeScript, Node.js, and PostgreSQL logistics APIs and distributed event pipelines.",
+    "skills": [
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "REST APIs",
+      "SQL Optimization",
+      "Docker",
+      "Git",
+      "Redis",
+      "Playwright",
+      "GitHub Actions",
+      "English (IELTS 7.5 (Fluent))",
+      "Indonesian (Native)"
+    ],
+    "experience": [
+      {
+        "role": "Backend Software Engineer",
+        "companyAndLocation": "PT Logistik Cerdas Nusantara, Jakarta, Indonesia",
+        "period": "Mar 2022 - Present",
+        "bullets": [
+          "Reduced p95 shipment-status API latency by 42% (from 310ms to 180ms) via SQL index tuning",
+          "Maintained 99.95% service uptime across 18 months of production releases",
+          "Architected REST APIs in TypeScript and Node.js backed by PostgreSQL for shipment tracking",
+          "Implemented asynchronous order webhook workers processing 120,000 daily parcel events"
+        ]
+      },
+      {
+        "role": "Junior Backend Developer",
+        "companyAndLocation": "PT Solusi Niaga Digital, Jakarta, Indonesia",
+        "period": "Sep 2020 - Feb 2022",
+        "bullets": [
+          "Automated nightly warehouse stock sync, saving 6 hours of manual operations per week",
+          "Built inventory reconciliation endpoints and automated integration test suites"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degreeAndMajor": "B.Sc. in Informatics Engineering",
+        "institutionAndLocation": "Institut Teknologi Bandung, Bandung, Indonesia",
+        "period": "Aug 2016 - Jul 2020",
+        "details": "GPA: 3.74/4.00"
+      }
+    ],
+    "certifications": [
+      "AWS Certified Developer – Associate (May 2024)"
+    ],
+    "projects": [
+      {
+        "name": "Open Freight Webhook Validator",
+        "period": "Jan 2024 - Apr 2024",
+        "description": "CLI verification harness for validating carrier webhook payloads against JSON Schema.",
+        "outcomes": [
+          "Adopted by 4 internal logistics integrations to catch schema drift before deploy"
+        ]
+      }
+    ]
+  },
+  "sourceTrace": [
+    {
+      "targetField": "identity",
+      "claimText": "Nadia Kusuma",
+      "sourceRef": "order_metadata.customerName",
+      "verified": true
+    },
+    {
+      "targetField": "education[0]",
+      "claimText": "Institut Teknologi Bandung (2016-08 - 2020-07)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "work[0]",
+      "claimText": "PT Logistik Cerdas Nusantara - Backend Software Engineer (2022-03 - present)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "work[1]",
+      "claimText": "PT Solusi Niaga Digital - Junior Backend Developer (2020-09 - 2022-02)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[0]",
+      "claimText": "English: IELTS 7.5 (Fluent)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[1]",
+      "claimText": "Indonesian: Native",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "certifications[0]",
+      "claimText": "AWS Certified Developer – Associate",
+      "sourceRef": "intake_profile",
+      "verified": true
+    }
+  ],
+  "inferredFlags": []
+}

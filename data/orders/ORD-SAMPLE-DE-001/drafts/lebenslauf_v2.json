@@ -1,0 +1,109 @@
+{
+  "country": "germany",
+  "documentType": "lebenslauf",
+  "promptVersion": "de-lebenslauf-v1.0",
+  "generatedAt": "2026-12-13T06:18:42.142Z",
+  "aiMode": "no_ai",
+  "content": {
+    "fullName": "Rizky Nugroho",
+    "headline": "Ausbildung zum Mechatroniker",
+    "address": "Jl. Prof. Soedarto 18, 50275, Semarang",
+    "phone": "+6281511223003",
+    "email": "rizky.nugroho.fictional@example.com",
+    "experience": [
+      {
+        "period": "10/2022 – heute",
+        "role": "Techniker für Anlagenwartung",
+        "companyAndLocation": "PT Sinar Industri Jawa, Semarang, Indonesien",
+        "bullets": [
+          "Durchführung vorbeugender Wartung an SPS-gesteuerten Förderanlagen",
+          "Fehlersuche an elektrischen Schaltkreisen und Sensoren nach Schaltplan",
+          "Dokumentation von Wartungsprotokollen im internen Instandhaltungssystem",
+          "Reduzierung ungeplanter Stillstandszeiten um 14 % im Jahr 2024"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "period": "09/2019 – 08/2022",
+        "degreeAndMajor": "Diploma III (D3) – Elektrotechnik / Automatisierung",
+        "institutionAndLocation": "Politeknik Negeri Semarang, Semarang, Indonesien",
+        "details": "Note / GPA: 3,62 / 4,00"
+      }
+    ],
+    "furtherTraining": [
+      {
+        "period": "01/2025 – 02/2026",
+        "title": "Deutsch-Intensivkurs B1–B2",
+        "provider": "Goethe-Institut Jakarta"
+      }
+    ],
+    "languages": [
+      {
+        "language": "Indonesisch",
+        "cefrLevel": "Muttersprache"
+      },
+      {
+        "language": "Deutsch",
+        "cefrLevel": "B2 (Goethe-Zertifikat B2)"
+      },
+      {
+        "language": "Englisch",
+        "cefrLevel": "B1"
+      }
+    ],
+    "itSkills": [
+      "SPS-Grundlagen (Siemens TIA Portal)",
+      "Schaltplanlesen",
+      "Messtechnik",
+      "AutoCAD Electrical",
+      "Multimeter",
+      "MS Office"
+    ],
+    "drivingLicense": "Klasse B (indonesischer Führerschein)",
+    "interests": [
+      "Robotik-Bastelprojekte",
+      "Ausdauersport"
+    ],
+    "closingPlaceAndDate": "Semarang, 15.12.2026"
+  },
+  "sourceTrace": [
+    {
+      "targetField": "identity",
+      "claimText": "Rizky Nugroho",
+      "sourceRef": "order_metadata.customerName",
+      "verified": true
+    },
+    {
+      "targetField": "education[0]",
+      "claimText": "Politeknik Negeri Semarang (2019-09 - 2022-08)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "work[0]",
+      "claimText": "PT Sinar Industri Jawa - Techniker für Anlagenwartung (2022-10 - present)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[0]",
+      "claimText": "Indonesisch: Muttersprache",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[1]",
+      "claimText": "Deutsch: B2 (Goethe-Zertifikat B2)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[2]",
+      "claimText": "Englisch: B1",
+      "sourceRef": "intake_profile",
+      "verified": true
+    }
+  ],
+  "inferredFlags": []
+}

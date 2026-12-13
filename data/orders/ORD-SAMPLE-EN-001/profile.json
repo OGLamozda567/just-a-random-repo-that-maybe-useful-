@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "1.0",
+  "identity": {
+    "fullName": "Nadia Kusuma",
+    "firstName": "Nadia",
+    "lastName": "Kusuma",
+    "nationality": "Indonesia"
+  },
+  "contact": {
+    "whatsapp": "+6281644556004",
+    "phone": "+62 816-4455-6004",
+    "country": "Indonesia",
+    "email": "nadia.kusuma.fictional@example.com",
+    "city": "Jakarta, Indonesia",
+    "linkedin": "linkedin.com/in/nadia-kusuma-fictional"
+  },
+  "education": [
+    {
+      "id": "en_edu_1",
+      "institution": "Institut Teknologi Bandung",
+      "location": "Bandung, Indonesia",
+      "degree": "B.Sc.",
+      "major": "Informatics Engineering",
+      "startDate": "2016-08",
+      "endDate": "2020-07",
+      "status": "graduated",
+      "gpa": "3.74/4.00",
+      "sourceRef": "intake_profile"
+    }
+  ],
+  "work": [
+    {
+      "id": "en_work_1",
+      "company": "PT Logistik Cerdas Nusantara",
+      "location": "Jakarta, Indonesia",
+      "role": "Backend Software Engineer",
+      "startDate": "2022-03",
+      "endDate": "present",
+      "responsibilities": [
+        "Architected REST APIs in TypeScript and Node.js backed by PostgreSQL for shipment tracking",
+        "Implemented asynchronous order webhook workers processing 120,000 daily parcel events"
+      ],
+      "achievements": [
+        "Reduced p95 shipment-status API latency by 42% (from 310ms to 180ms) via SQL index tuning",
+        "Maintained 99.95% service uptime across 18 months of production releases"
+      ],
+      "sourceRef": "intake_profile"
+    },
+    {
+      "id": "en_work_2",
+      "company": "PT Solusi Niaga Digital",
+      "location": "Jakarta, Indonesia",
+      "role": "Junior Backend Developer",
+      "startDate": "2020-09",
+      "endDate": "2022-02",
+      "responsibilities": [
+        "Built inventory reconciliation endpoints and automated integration test suites"
+      ],
+      "achievements": [
+        "Automated nightly warehouse stock sync, saving 6 hours of manual operations per week"
+      ],
+      "sourceRef": "intake_profile"
+    }
+  ],
+  "furtherTraining": [],
+  "skills": {
+    "technical": [
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "REST APIs",
+      "SQL Optimization",
+      "Docker"
+    ],
+    "tools": [
+      "Git",
+      "Redis",
+      "Playwright",
+      "GitHub Actions"
+    ],
+    "soft": [],
+    "other": []
+  },
+  "languages": [
+    {
+      "language": "English",
+      "level": "IELTS 7.5 (Fluent)",
+      "sourceRef": "intake_profile"
+    },
+    {
+      "language": "Indonesian",
+      "level": "Native",
+      "sourceRef": "intake_profile"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer – Associate",
+      "dateObtained": "2024-05",
+      "sourceRef": "intake_profile"
+    }
+  ],
+  "awards": [],
+  "projects": [
+    {
+      "name": "Open Freight Webhook Validator",
+      "startDate": "2024-01",
+      "endDate": "2024-04",
+      "description": "CLI verification harness for validating carrier webhook payloads against JSON Schema.",
+      "outcomes": [
+        "Adopted by 4 internal logistics integrations to catch schema drift before deploy"
+      ],
+      "sourceRef": "intake_profile"
+    }
+  ],
+  "references": [],
+  "interests": [],
+  "target": {
+    "country": "english",
+    "applicationType": "experienced",
+    "targetRole": "Backend Software Engineer",
+    "targetCompany": "Northstar Logistics Inc.",
+    "jobDescription": "Seeking Backend Software Engineer experienced with TypeScript, Node.js, PostgreSQL, REST APIs, and distributed queue processing.",
+    "motivationNotes": "Backend Software Engineer with 4+ years building high-throughput TypeScript, Node.js, and PostgreSQL logistics APIs and distributed event pipelines."
+  },
+  "options": {
+    "germanyIncludePhoto": false,
+    "germanyIncludeDob": false,
+    "germanyIncludePlaceOfBirth": false,
+    "germanyIncludeNationality": false,
+    "koreaBlindMode": false,
+    "koreaIncludePhoto": true,
+    "koreaIncludeDob": true,
+    "englishPageSize": "letter",
+    "englishExperiencedTwoPage": false
+  },
+  "notes": [],
+  "sourceTraces": {
+    "identity.fullName": "order_metadata.customerName"
+  }
+}

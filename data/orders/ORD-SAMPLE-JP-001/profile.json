@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "1.0",
+  "identity": {
+    "fullName": "Andi Pratama",
+    "firstName": "Andi",
+    "lastName": "Pratama",
+    "nationality": "Indonesia",
+    "furigana": "アンディ プラタマ",
+    "dateOfBirth": "1998-05-14",
+    "placeOfBirth": "Bandung"
+  },
+  "contact": {
+    "whatsapp": "+6281234567001",
+    "phone": "+6281234567001",
+    "country": "Indonesia",
+    "email": "andi.pratama.fictional@example.com",
+    "postalCode": "40286",
+    "address": "インドネシア共和国 西ジャワ州 バンドン市 スカルノハッタ通り112番地",
+    "city": "Bandung"
+  },
+  "education": [
+    {
+      "id": "edu_1",
+      "institution": "インドネシア国立第2バンドン職業高等学校（SMK Negeri 2 Bandung）",
+      "major": "自動車整備科",
+      "startDate": "2013-07",
+      "endDate": "2016-05",
+      "status": "graduated",
+      "sourceRef": "old_cv.docx"
+    }
+  ],
+  "work": [
+    {
+      "id": "work_1",
+      "company": "PT Nusantara Motor Bandung",
+      "industry": "自動車販売・整備業",
+      "location": "Bandung, Indonesia",
+      "role": "自動車整備士（定期点検担当）",
+      "employmentType": "正社員",
+      "startDate": "2016-07",
+      "endDate": "2021-03",
+      "responsibilities": [
+        "乗用車の定期点検およびオイル・ブレーキ部品の交換作業",
+        "OBD-II診断機を用いた故障診断および整備記録の作成"
+      ],
+      "achievements": [
+        "月平均85台の定期点検を無事故で完了"
+      ],
+      "sourceRef": "old_cv.docx"
+    },
+    {
+      "id": "work_2",
+      "company": "PT Karya Jaya Otomotif",
+      "industry": "自動車整備・車検サービス",
+      "location": "Bandung, Indonesia",
+      "role": "シニア整備士",
+      "employmentType": "正社員",
+      "startDate": "2021-04",
+      "endDate": "present",
+      "responsibilities": [
+        "エンジン・ブレーキ系統の分解整備および納車前最終検査",
+        "新人整備士3名への安全作業手順指導"
+      ],
+      "achievements": [
+        "再整備率を前年比18%削減"
+      ],
+      "sourceRef": "old_cv.docx"
+    }
+  ],
+  "furtherTraining": [],
+  "skills": {
+    "technical": [
+      "定期点検・車検整備",
+      "OBD-II故障診断",
+      "ブレーキ・足回り整備"
+    ],
+    "tools": [
+      "OBD-IIスキャナー",
+      "油圧リフト",
+      "トルクレンチ"
+    ],
+    "soft": [
+      "安全確認徹底",
+      "後輩指導"
+    ],
+    "other": []
+  },
+  "languages": [
+    {
+      "language": "Japanese",
+      "level": "JLPT N4",
+      "dateObtained": "2024-12",
+      "sourceRef": "old_cv.docx"
+    },
+    {
+      "language": "Indonesian",
+      "level": "Native",
+      "sourceRef": "profile"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "特定技能1号 自動車整備分野 評価試験",
+      "issuer": "一般社団法人日本自動車整備振興会連合会",
+      "dateObtained": "2025-02",
+      "sourceRef": "old_cv.docx"
+    }
+  ],
+  "awards": [],
+  "projects": [],
+  "references": [],
+  "interests": [],
+  "target": {
+    "country": "japan",
+    "applicationType": "ssw_tokutei_ginou",
+    "targetRole": "自動車整備士（特定技能）",
+    "targetCompany": "東海オートサービス株式会社",
+    "motivationNotes": "8年以上の自動車整備実務経験と特定技能試験合格で培った知識を活かし、日本の高い安全基準のもとで貴社の整備品質向上に貢献したく志望いたしました。"
+  },
+  "options": {
+    "germanyIncludePhoto": false,
+    "germanyIncludeDob": false,
+    "germanyIncludePlaceOfBirth": false,
+    "germanyIncludeNationality": false,
+    "koreaBlindMode": false,
+    "koreaIncludePhoto": true,
+    "koreaIncludeDob": true,
+    "englishPageSize": "letter",
+    "japanSubmissionDate": "2026-12-15",
+    "japanGender": "",
+    "japanRequests": "貴社の規定に従います。"
+  },
+  "notes": [
+    "Parsed raw WhatsApp intake text."
+  ],
+  "sourceTraces": {
+    "identity.fullName": "order_metadata.customerName",
+    "photo": "attachment:photo_formal.png",
+    "identity.placeOfBirth": "whatsapp_line_13: TTL: Bandung, 14 Mei 1998"
+  },
+  "photo": {
+    "path": "/app/applet/data/orders/ORD-SAMPLE-JP-001/intake/photo_formal.png",
+    "mimeType": "image/png",
+    "width": 300,
+    "height": 400,
+    "aspectRatio": 0.75,
+    "isFormalIdStyle": true
+  }
+}

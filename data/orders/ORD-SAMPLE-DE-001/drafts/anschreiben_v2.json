@@ -1,0 +1,62 @@
+{
+  "country": "germany",
+  "documentType": "anschreiben",
+  "promptVersion": "de-anschreiben-v1.0",
+  "generatedAt": "2026-12-13T06:18:42.144Z",
+  "aiMode": "no_ai",
+  "content": {
+    "senderName": "Rizky Nugroho",
+    "senderAddressLine": "Jl. Prof. Soedarto 18, 50275, Semarang",
+    "senderPhone": "+6281511223003",
+    "senderEmail": "rizky.nugroho.fictional@example.com",
+    "recipientBlock": "Müller Automatisierungstechnik GmbH\nPersonalabteilung\nIndustriestraße 24\n70565 Stuttgart\nDeutschland",
+    "placeAndDate": "Semarang, 13.12.2026",
+    "subjectLine": "Bewerbung als Ausbildung zum Mechatroniker",
+    "salutation": "Sehr geehrte Damen und Herren,",
+    "paragraphs": [
+      "Mit meinem abgeschlossenen Studium der Elektrotechnik, zweijähriger Praxiserfahrung in der Anlagenwartung und meinem Goethe-Zertifikat B2 möchte ich meine Kenntnisse im deutschen dualen Ausbildungssystem gezielt als Mechatroniker einbringen.",
+      "In meiner bisherigen Tätigkeit konnte ich fundierte Kenntnisse in SPS-Grundlagen (Siemens TIA Portal), Schaltplanlesen, Messtechnik aufbauen.",
+      "Ich freue mich über die Einladung zu einem persönlichen Gespräch."
+    ],
+    "closingFormula": "Mit freundlichen Grüßen"
+  },
+  "sourceTrace": [
+    {
+      "targetField": "identity",
+      "claimText": "Rizky Nugroho",
+      "sourceRef": "order_metadata.customerName",
+      "verified": true
+    },
+    {
+      "targetField": "education[0]",
+      "claimText": "Politeknik Negeri Semarang (2019-09 - 2022-08)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "work[0]",
+      "claimText": "PT Sinar Industri Jawa - Techniker für Anlagenwartung (2022-10 - present)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[0]",
+      "claimText": "Indonesisch: Muttersprache",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[1]",
+      "claimText": "Deutsch: B2 (Goethe-Zertifikat B2)",
+      "sourceRef": "intake_profile",
+      "verified": true
+    },
+    {
+      "targetField": "languages[2]",
+      "claimText": "Englisch: B1",
+      "sourceRef": "intake_profile",
+      "verified": true
+    }
+  ],
+  "inferredFlags": []
+}

@@ -1,0 +1,126 @@
+{
+  "orderId": "ORD-SAMPLE-KR-001",
+  "documentType": "jagisogaeseo",
+  "version": 2,
+  "passed": true,
+  "criticalFailures": 0,
+  "warnings": 0,
+  "checks": [
+    {
+      "name": "page_count",
+      "passed": true,
+      "severity": "critical",
+      "details": "PDF has 1 page(s); pack limit is 2."
+    },
+    {
+      "name": "page_size",
+      "passed": true,
+      "severity": "critical",
+      "details": "Expected A4, got A4 (209.9x297mm)."
+    },
+    {
+      "name": "fonts_embedded",
+      "passed": true,
+      "severity": "critical",
+      "details": "Embedded fonts: AAAAAA+NotoSansKRThin-Bold, BAAAAA+NotoSansKRThin-Bold, CAAAAA+NotoSansKRThin-Bold, DAAAAA+NotoSansKRThin-Regular, EAAAAA+NotoSansKRThin-Regular, FAAAAA+NotoSansKRThin-Regular, GAAAAA+NotoSansKRThin-Regular, HAAAAA+NotoSansKRThin-Regular, IAAAAA+NotoSansKRThin-Regular, JAAAAA+NotoSansKRThin-Regular, KAAAAA+NotoSansKRThin-Regular, LAAAAA+NotoSansKRThin-Regular, MAAAAA+NotoSansKRThin-Bold, NAAAAA+NotoSansKRThin-Bold, OAAAAA+NotoSansKRThin-Bold, PAAAAA+NotoSansKRThin-Regular"
+    },
+    {
+      "name": "pdf_text_layer_and_cjk",
+      "passed": true,
+      "severity": "critical",
+      "details": "Extracted 600 chars cleanly with selectable text layer."
+    },
+    {
+      "name": "docx_valid_and_matches_pdf",
+      "passed": true,
+      "severity": "critical",
+      "details": "DOCX OOXML valid=true, extracted 383 chars, token parity with PDF=100.0%."
+    },
+    {
+      "name": "no_placeholder_or_indonesian_leak",
+      "passed": true,
+      "severity": "critical",
+      "details": "No placeholder or leftover Indonesian labels detected."
+    },
+    {
+      "name": "korea_forbidden_fields",
+      "passed": true,
+      "severity": "critical",
+      "details": "No prohibited Korean personal fields (RRN, religion, marital status, height/weight, family background)."
+    },
+    {
+      "name": "korea_name_transliteration_and_blind_check",
+      "passed": true,
+      "severity": "critical",
+      "details": "Hangul name consistency and blind-hiring constraints verified."
+    },
+    {
+      "name": "korea_jagisogaeseo_char_limits",
+      "passed": true,
+      "severity": "critical",
+      "details": "1. 지원동기 및 직무 역량: 93/600자 | 2. 주요 경력 및 성과: 88/700자 | 3. 입사 후 포부: 56/500자"
+    },
+    {
+      "name": "timeline_audit",
+      "passed": true,
+      "severity": "info",
+      "details": "Chronology, gaps, and overlaps clean."
+    },
+    {
+      "name": "fact_lock_audit",
+      "passed": true,
+      "severity": "info",
+      "details": "All 6 claims traced to intake data."
+    },
+    {
+      "name": "page_thumbnails_generated",
+      "passed": true,
+      "severity": "warning",
+      "details": "Generated 1 PNG preview(s) in data/orders/ORD-SAMPLE-KR-001/qa/previews."
+    }
+  ],
+  "pageCount": 1,
+  "expectedPageSize": "A4",
+  "actualPageSize": "A4",
+  "embeddedFonts": [
+    "AAAAAA+NotoSansKRThin-Bold",
+    "BAAAAA+NotoSansKRThin-Bold",
+    "CAAAAA+NotoSansKRThin-Bold",
+    "DAAAAA+NotoSansKRThin-Regular",
+    "EAAAAA+NotoSansKRThin-Regular",
+    "FAAAAA+NotoSansKRThin-Regular",
+    "GAAAAA+NotoSansKRThin-Regular",
+    "HAAAAA+NotoSansKRThin-Regular",
+    "IAAAAA+NotoSansKRThin-Regular",
+    "JAAAAA+NotoSansKRThin-Regular",
+    "KAAAAA+NotoSansKRThin-Regular",
+    "LAAAAA+NotoSansKRThin-Regular",
+    "MAAAAA+NotoSansKRThin-Bold",
+    "NAAAAA+NotoSansKRThin-Bold",
+    "OAAAAA+NotoSansKRThin-Bold",
+    "PAAAAA+NotoSansKRThin-Regular"
+  ],
+  "extractedTextSample": "자   기   소   개   서 한 빛 정 밀 ( 주 ) /   품질 관 리   (Quality Control)   ｜   시 티   라 흐 마 와티 1.   지 원동 기   및   직 무   역 량   (93 / 600 자 ) 산업 공 학   전공과   5 년 간의   전자부 품   품질 관 리   실 무   경 험 ,   그 리고   TOPIK 4 급 의   한 국 어   소 통   능력 을   바 탕 으 로   한 빛 정 밀 ( 주 ) 의   정 밀   제조   품질   향 상에   기 여 하고 자   합니 다 . 2.   주요   경 력   및   성과   (88 / 700 자 ) PT Mitra Elektronika Cikarang 에서   품질 관 리 (QC)   엔 지 니어 로   근 무 하 며",
+  "thumbnailPaths": [
+    "/app/applet/data/orders/ORD-SAMPLE-KR-001/qa/previews/jagisogaeseo_v2_page_1.png"
+  ],
+  "characterCounts": [
+    {
+      "section": "1. 지원동기 및 직무 역량",
+      "count": 93,
+      "limit": 600
+    },
+    {
+      "section": "2. 주요 경력 및 성과",
+      "count": 88,
+      "limit": 700
+    },
+    {
+      "section": "3. 입사 후 포부",
+      "count": 56,
+      "limit": 500
+    }
+  ],
+  "untracedStatements": [],
+  "checkedAt": "2026-12-13T06:18:42.133Z"
+}

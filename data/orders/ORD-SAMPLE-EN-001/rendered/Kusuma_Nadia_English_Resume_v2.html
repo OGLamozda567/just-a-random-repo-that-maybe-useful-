@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+/* noto-sans-cyrillic-ext-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-400-normal.woff") format('woff');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+
+/* noto-sans-cyrillic-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-400-normal.woff") format('woff');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+/* noto-sans-devanagari-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-400-normal.woff") format('woff');
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
+
+/* noto-sans-greek-ext-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-400-normal.woff") format('woff');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* noto-sans-greek-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-400-normal.woff") format('woff');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+
+/* noto-sans-vietnamese-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-400-normal.woff") format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* noto-sans-latin-ext-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-400-normal.woff") format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* noto-sans-latin-400-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-400-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-400-normal.woff") format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* noto-sans-cyrillic-ext-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-400-italic.woff") format('woff');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+
+/* noto-sans-cyrillic-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-400-italic.woff") format('woff');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+/* noto-sans-devanagari-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-400-italic.woff") format('woff');
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
+
+/* noto-sans-greek-ext-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-400-italic.woff") format('woff');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* noto-sans-greek-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-400-italic.woff") format('woff');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+
+/* noto-sans-vietnamese-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-400-italic.woff") format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* noto-sans-latin-ext-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-400-italic.woff") format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* noto-sans-latin-400-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-400-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-400-italic.woff") format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* noto-sans-cyrillic-ext-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-700-normal.woff") format('woff');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+
+/* noto-sans-cyrillic-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-700-normal.woff") format('woff');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+/* noto-sans-devanagari-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-700-normal.woff") format('woff');
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
+
+/* noto-sans-greek-ext-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-700-normal.woff") format('woff');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* noto-sans-greek-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-700-normal.woff") format('woff');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+
+/* noto-sans-vietnamese-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-700-normal.woff") format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* noto-sans-latin-ext-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-700-normal.woff") format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* noto-sans-latin-700-normal */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-700-normal.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-700-normal.woff") format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* noto-sans-cyrillic-ext-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-ext-700-italic.woff") format('woff');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+
+/* noto-sans-cyrillic-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-cyrillic-700-italic.woff") format('woff');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+/* noto-sans-devanagari-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-devanagari-700-italic.woff") format('woff');
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
+
+/* noto-sans-greek-ext-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-ext-700-italic.woff") format('woff');
+  unicode-range: U+1F00-1FFF;
+}
+
+/* noto-sans-greek-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-greek-700-italic.woff") format('woff');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+
+/* noto-sans-vietnamese-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-vietnamese-700-italic.woff") format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* noto-sans-latin-ext-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-ext-700-italic.woff") format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* noto-sans-latin-700-italic */
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-700-italic.woff2") format('woff2'), url("file:///app/applet/node_modules/@fontsource/noto-sans/files/noto-sans-latin-700-italic.woff") format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@page {
+  size: letter portrait;
+  margin: 0.65in 0.75in;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans', Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.42;
+  color: #111827;
+}
+.name {
+  font-size: 18pt;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  margin-bottom: 1.5mm;
+}
+.contact {
+  font-size: 9.8pt;
+  color: #374151;
+  margin-bottom: 4mm;
+  padding-bottom: 2.5mm;
+  border-bottom: 1.5px solid #111827;
+}
+h2 {
+  font-size: 11.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #9ca3af;
+  padding-bottom: 0.8mm;
+  margin-top: 4mm;
+  margin-bottom: 2mm;
+}
+.item {
+  margin-bottom: 3mm;
+  page-break-inside: avoid;
+}
+.item-top {
+  font-weight: 700;
+}
+.item-sub {
+  color: #374151;
+  font-size: 10pt;
+  margin-bottom: 1mm;
+}
+ul {
+  padding-left: 5mm;
+  margin-top: 1mm;
+}
+li {
+  margin-bottom: 0.8mm;
+}
+</style>
+</head>
+<body>
+  <div class="name">Nadia Kusuma</div>
+  <div class="contact">Jakarta, Indonesia | +62 816-4455-6004 | nadia.kusuma.fictional@example.com | linkedin.com/in/nadia-kusuma-fictional</div>
+
+  <h2>Professional Summary</h2>
+  <p>Backend Software Engineer with 4+ years building high-throughput TypeScript, Node.js, and PostgreSQL logistics APIs and distributed event pipelines.</p>
+
+  
+  <h2>Skills</h2>
+  <p>TypeScript • Node.js • PostgreSQL • REST APIs • SQL Optimization • Docker • Git • Redis • Playwright • GitHub Actions • English (IELTS 7.5 (Fluent)) • Indonesian (Native)</p>
+
+  
+  <h2>Work Experience</h2>
+  
+  <div class="item">
+    <div class="item-top">Backend Software Engineer — PT Logistik Cerdas Nusantara, Jakarta, Indonesia</div>
+    <div class="item-sub">Mar 2022 - Present</div>
+    <ul><li>Reduced p95 shipment-status API latency by 42% (from 310ms to 180ms) via SQL index tuning</li><li>Maintained 99.95% service uptime across 18 months of production releases</li><li>Architected REST APIs in TypeScript and Node.js backed by PostgreSQL for shipment tracking</li><li>Implemented asynchronous order webhook workers processing 120,000 daily parcel events</li></ul>
+  </div>
+  <div class="item">
+    <div class="item-top">Junior Backend Developer — PT Solusi Niaga Digital, Jakarta, Indonesia</div>
+    <div class="item-sub">Sep 2020 - Feb 2022</div>
+    <ul><li>Automated nightly warehouse stock sync, saving 6 hours of manual operations per week</li><li>Built inventory reconciliation endpoints and automated integration test suites</li></ul>
+  </div>
+
+  <h2>Education</h2>
+  
+  <div class="item">
+    <div class="item-top">B.Sc. in Informatics Engineering</div>
+    <div class="item-sub">Institut Teknologi Bandung, Bandung, Indonesia | Aug 2016 - Jul 2020</div>
+    <p>GPA: 3.74/4.00</p>
+  </div>
+
+  
+  <h2>Certifications</h2>
+  <ul><li>AWS Certified Developer – Associate (May 2024)</li></ul>
+
+  
+  <h2>Projects</h2>
+  
+  <div class="item">
+    <div class="item-top">Open Freight Webhook Validator (Jan 2024 - Apr 2024)</div>
+    <p>CLI verification harness for validating carrier webhook payloads against JSON Schema.</p>
+    <ul><li>Adopted by 4 internal logistics integrations to catch schema drift before deploy</li></ul>
+  </div>
+</body>
+</html>

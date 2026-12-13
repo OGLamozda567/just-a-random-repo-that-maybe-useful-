@@ -1,0 +1,111 @@
+{
+  "country": "japan",
+  "documentType": "rirekisho",
+  "promptVersion": "jp-rirekisho-v1.0",
+  "generatedAt": "2026-12-13T06:18:37.435Z",
+  "aiMode": "no_ai",
+  "content": {
+    "submissionDateIso": "2026-12-15",
+    "furiganaName": "アンディ プラタマ",
+    "fullName": "Andi Pratama",
+    "gender": "",
+    "postalCode": "40286",
+    "addressFurigana": "",
+    "address": "インドネシア共和国 西ジャワ州 バンドン市 スカルノハッタ通り112番地",
+    "phone": "+6281234567001",
+    "email": "andi.pratama.fictional@example.com",
+    "educationRows": [
+      {
+        "year": "2013",
+        "month": "7",
+        "text": "インドネシア国立第2バンドン職業高等学校（SMK Negeri 2 Bandung） 自動車整備科 入学"
+      },
+      {
+        "year": "2016",
+        "month": "5",
+        "text": "インドネシア国立第2バンドン職業高等学校（SMK Negeri 2 Bandung） 自動車整備科 卒業"
+      }
+    ],
+    "workRows": [
+      {
+        "year": "2016",
+        "month": "7",
+        "text": "PT Nusantara Motor Bandung（自動車整備士（定期点検担当）） 入社"
+      },
+      {
+        "year": "2021",
+        "month": "3",
+        "text": "PT Nusantara Motor Bandung 退職"
+      },
+      {
+        "year": "2021",
+        "month": "4",
+        "text": "PT Karya Jaya Otomotif（シニア整備士） 入社"
+      },
+      {
+        "year": "",
+        "month": "",
+        "text": "現在に至る"
+      }
+    ],
+    "licenseRows": [
+      {
+        "year": "2024",
+        "month": "12",
+        "text": "日本語能力試験 JLPT N4 取得"
+      },
+      {
+        "year": "2025",
+        "month": "2",
+        "text": "特定技能1号 自動車整備分野 評価試験 取得"
+      }
+    ],
+    "motivation": "8年以上の自動車整備実務経験と特定技能試験合格で培った知識を活かし、日本の高い安全基準のもとで貴社の整備品質向上に貢献したく志望いたしました。",
+    "requests": "貴社の規定に従います。"
+  },
+  "sourceTrace": [
+    {
+      "targetField": "identity",
+      "claimText": "Andi Pratama",
+      "sourceRef": "order_metadata.customerName",
+      "verified": true
+    },
+    {
+      "targetField": "education[0]",
+      "claimText": "インドネシア国立第2バンドン職業高等学校（SMK Negeri 2 Bandung） (2013-07 - 2016-05)",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "work[0]",
+      "claimText": "PT Nusantara Motor Bandung - 自動車整備士（定期点検担当） (2016-07 - 2021-03)",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "work[1]",
+      "claimText": "PT Karya Jaya Otomotif - シニア整備士 (2021-04 - present)",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "languages[0]",
+      "claimText": "Japanese: JLPT N4",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "languages[1]",
+      "claimText": "Indonesian: Native",
+      "sourceRef": "profile",
+      "verified": true
+    },
+    {
+      "targetField": "certifications[0]",
+      "claimText": "特定技能1号 自動車整備分野 評価試験",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    }
+  ],
+  "inferredFlags": []
+}

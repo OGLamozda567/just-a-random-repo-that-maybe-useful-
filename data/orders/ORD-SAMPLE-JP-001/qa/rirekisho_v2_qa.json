@@ -1,0 +1,140 @@
+{
+  "orderId": "ORD-SAMPLE-JP-001",
+  "documentType": "rirekisho",
+  "version": 2,
+  "passed": true,
+  "criticalFailures": 0,
+  "warnings": 0,
+  "checks": [
+    {
+      "name": "page_count",
+      "passed": true,
+      "severity": "critical",
+      "details": "PDF has 2 page(s); pack limit is 2."
+    },
+    {
+      "name": "page_size",
+      "passed": true,
+      "severity": "critical",
+      "details": "Expected A4, got A4 (209.9x297mm)."
+    },
+    {
+      "name": "fonts_embedded",
+      "passed": true,
+      "severity": "critical",
+      "details": "Embedded fonts: AAAAAA+NotoSansJPThin-Bold, BAAAAA+NotoSansJPThin-Bold, CAAAAA+NotoSansJPThin-Bold, DAAAAA+NotoSansJPThin-Regular, EAAAAA+NotoSansJPThin-Regular, FAAAAA+NotoSansJPThin-Regular, GAAAAA+NotoSansJPThin-Regular, HAAAAA+NotoSansJPThin-Regular, IAAAAA+NotoSansJPThin-Regular, JAAAAA+NotoSansJPThin-Regular, KAAAAA+NotoSansJPThin-Regular, LAAAAA+NotoSansJPThin-Bold, MAAAAA+NotoSansJPThin-Regular, NAAAAA+NotoSansJPThin-Regular, OAAAAA+NotoSansJPThin-Regular, PAAAAA+NotoSansJPThin-Regular, QAAAAA+NotoSansJPThin-Regular, RAAAAA+NotoSansJPThin-Regular, SAAAAA+NotoSansJPThin-Bold, TAAAAA+NotoSansJPThin-Bold, UAAAAA+NotoSansJPThin-Bold, VAAAAA+NotoSansJPThin-Bold, WAAAAA+NotoSansJPThin-Bold, XAAAAA+NotoSansJPThin-Regular, YAAAAA+NotoSansJPThin-Regular, ZAAAAA+NotoSansJPThin-Regular, ABAAAA+NotoSansJPThin-Regular, BBAAAA+NotoSansJPThin-Regular, CBAAAA+NotoSansJPThin-Regular, DBAAAA+NotoSansJPThin-Regular, EBAAAA+NotoSansJPThin-Regular, FBAAAA+NotoSansJPThin-Regular, GBAAAA+NotoSansJPThin-Bold, HBAAAA+NotoSansJPThin-Bold, IBAAAA+NotoSansJPThin-Bold, JBAAAA+NotoSansJPThin-Bold, KBAAAA+NotoSansJPThin-Bold, LBAAAA+NotoSansJPThin-Bold, MBAAAA+NotoSansJPThin-Regular, NBAAAA+NotoSansJPThin-Regular, OBAAAA+NotoSansJPThin-Regular, PBAAAA+NotoSansJPThin-Regular, QBAAAA+NotoSansJPThin-Bold, RBAAAA+NotoSansJPThin-Bold, SBAAAA+NotoSansJPThin-Bold, TBAAAA+NotoSansJPThin-Bold"
+    },
+    {
+      "name": "pdf_text_layer_and_cjk",
+      "passed": true,
+      "severity": "critical",
+      "details": "Extracted 1116 chars cleanly with selectable text layer."
+    },
+    {
+      "name": "docx_valid_and_matches_pdf",
+      "passed": true,
+      "severity": "critical",
+      "details": "DOCX OOXML valid=true, extracted 741 chars, token parity with PDF=97.6%."
+    },
+    {
+      "name": "no_placeholder_or_indonesian_leak",
+      "passed": true,
+      "severity": "critical",
+      "details": "No placeholder or leftover Indonesian labels detected."
+    },
+    {
+      "name": "japan_mhlw_forbidden_fields",
+      "passed": true,
+      "severity": "critical",
+      "details": "Compliant with MHLW 2021 model (no spouse, dependents, or commute-time fields)."
+    },
+    {
+      "name": "japan_age_calculation",
+      "passed": true,
+      "severity": "critical",
+      "details": "Calculated age 満 28 歳 verified in PDF/DOCX."
+    },
+    {
+      "name": "photo_presence_and_aspect_ratio",
+      "passed": true,
+      "severity": "info",
+      "details": "Photo 300x400px (ratio 0.75) matches portrait spec."
+    },
+    {
+      "name": "timeline_audit",
+      "passed": true,
+      "severity": "info",
+      "details": "Chronology, gaps, and overlaps clean."
+    },
+    {
+      "name": "fact_lock_audit",
+      "passed": true,
+      "severity": "info",
+      "details": "All 7 claims traced to intake data."
+    },
+    {
+      "name": "page_thumbnails_generated",
+      "passed": true,
+      "severity": "warning",
+      "details": "Generated 2 PNG preview(s) in data/orders/ORD-SAMPLE-JP-001/qa/previews."
+    }
+  ],
+  "pageCount": 2,
+  "expectedPageSize": "A4",
+  "actualPageSize": "A4",
+  "embeddedFonts": [
+    "AAAAAA+NotoSansJPThin-Bold",
+    "BAAAAA+NotoSansJPThin-Bold",
+    "CAAAAA+NotoSansJPThin-Bold",
+    "DAAAAA+NotoSansJPThin-Regular",
+    "EAAAAA+NotoSansJPThin-Regular",
+    "FAAAAA+NotoSansJPThin-Regular",
+    "GAAAAA+NotoSansJPThin-Regular",
+    "HAAAAA+NotoSansJPThin-Regular",
+    "IAAAAA+NotoSansJPThin-Regular",
+    "JAAAAA+NotoSansJPThin-Regular",
+    "KAAAAA+NotoSansJPThin-Regular",
+    "LAAAAA+NotoSansJPThin-Bold",
+    "MAAAAA+NotoSansJPThin-Regular",
+    "NAAAAA+NotoSansJPThin-Regular",
+    "OAAAAA+NotoSansJPThin-Regular",
+    "PAAAAA+NotoSansJPThin-Regular",
+    "QAAAAA+NotoSansJPThin-Regular",
+    "RAAAAA+NotoSansJPThin-Regular",
+    "SAAAAA+NotoSansJPThin-Bold",
+    "TAAAAA+NotoSansJPThin-Bold",
+    "UAAAAA+NotoSansJPThin-Bold",
+    "VAAAAA+NotoSansJPThin-Bold",
+    "WAAAAA+NotoSansJPThin-Bold",
+    "XAAAAA+NotoSansJPThin-Regular",
+    "YAAAAA+NotoSansJPThin-Regular",
+    "ZAAAAA+NotoSansJPThin-Regular",
+    "ABAAAA+NotoSansJPThin-Regular",
+    "BBAAAA+NotoSansJPThin-Regular",
+    "CBAAAA+NotoSansJPThin-Regular",
+    "DBAAAA+NotoSansJPThin-Regular",
+    "EBAAAA+NotoSansJPThin-Regular",
+    "FBAAAA+NotoSansJPThin-Regular",
+    "GBAAAA+NotoSansJPThin-Bold",
+    "HBAAAA+NotoSansJPThin-Bold",
+    "IBAAAA+NotoSansJPThin-Bold",
+    "JBAAAA+NotoSansJPThin-Bold",
+    "KBAAAA+NotoSansJPThin-Bold",
+    "LBAAAA+NotoSansJPThin-Bold",
+    "MBAAAA+NotoSansJPThin-Regular",
+    "NBAAAA+NotoSansJPThin-Regular",
+    "OBAAAA+NotoSansJPThin-Regular",
+    "PBAAAA+NotoSansJPThin-Regular",
+    "QBAAAA+NotoSansJPThin-Bold",
+    "RBAAAA+NotoSansJPThin-Bold",
+    "SBAAAA+NotoSansJPThin-Bold",
+    "TBAAAA+NotoSansJPThin-Bold"
+  ],
+  "extractedTextSample": "履   歴   書   2026 年 12 月 15 日 現 在 ふりがな   アンディ   プラタマ 氏   名   Andi Pratama 生年 月日   1998 年 5 月 14 日 生（ 満   28   歳 ）   ※ 性別 ふりがな   電   話   +6281234567001 現 住 所 〒 40286 インドネシア 共 和 国   西 ジャワ 州   バンドン 市   スカルノハ ッタ 通 り 112 番 地 E-mail   andi.pratama.fictional@example.com 年   月   学 歴 ‧ 職 歴 （ 各 別 にまとめて 書 く ） 学   歴 2013   7   インドネシア 国 立 第 2 バンドン 職 業高 等 学 校 （ SMK Negeri 2 Bandung ）   自 動 車 整 備 科   入 学 2016   5",
+  "thumbnailPaths": [
+    "/app/applet/data/orders/ORD-SAMPLE-JP-001/qa/previews/rirekisho_v2_page_1.png",
+    "/app/applet/data/orders/ORD-SAMPLE-JP-001/qa/previews/rirekisho_v2_page_2.png"
+  ],
+  "untracedStatements": [],
+  "checkedAt": "2026-12-13T06:18:40.175Z"
+}

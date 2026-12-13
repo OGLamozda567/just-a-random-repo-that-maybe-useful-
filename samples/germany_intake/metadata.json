@@ -1,0 +1,127 @@
+{
+  "orderId": "ORD-SAMPLE-DE-001",
+  "customerName": "Rizky Nugroho",
+  "whatsappNumber": "+6281511223003",
+  "targetCountry": "germany",
+  "applicationType": "ausbildung",
+  "targetRole": "Ausbildung zum Mechatroniker",
+  "targetCompany": "Müller Automatisierungstechnik GmbH",
+  "deadline": "2026-12-29",
+  "options": {
+    "germanyIncludePhoto": false,
+    "germanyIncludeDob": false,
+    "germanyIncludePlaceOfBirth": false,
+    "germanyIncludeNationality": false,
+    "germanyIncludeAnschreiben": true,
+    "germanyDrivingLicense": "Klasse B (indonesischer Führerschein)",
+    "germanySignaturePlace": "Semarang",
+    "germanySignatureDate": "2026-12-15"
+  },
+  "profile": {
+    "identity": {
+      "fullName": "Rizky Nugroho",
+      "firstName": "Rizky",
+      "lastName": "Nugroho",
+      "dateOfBirth": "2001-03-19",
+      "placeOfBirth": "Semarang",
+      "nationality": "Indonesisch"
+    },
+    "contact": {
+      "phone": "+6281511223003",
+      "email": "rizky.nugroho.fictional@example.com",
+      "postalCode": "50275",
+      "address": "Jl. Prof. Soedarto 18",
+      "city": "Semarang"
+    },
+    "education": [
+      {
+        "id": "de_edu_1",
+        "institution": "Politeknik Negeri Semarang",
+        "location": "Semarang, Indonesien",
+        "degree": "Diploma III (D3)",
+        "major": "Elektrotechnik / Automatisierung",
+        "startDate": "2019-09",
+        "endDate": "2022-08",
+        "status": "graduated",
+        "gpa": "3,62 / 4,00",
+        "sourceRef": "intake_profile"
+      }
+    ],
+    "work": [
+      {
+        "id": "de_work_1",
+        "company": "PT Sinar Industri Jawa",
+        "location": "Semarang, Indonesien",
+        "role": "Techniker für Anlagenwartung",
+        "startDate": "2022-10",
+        "endDate": "present",
+        "responsibilities": [
+          "Durchführung vorbeugender Wartung an SPS-gesteuerten Förderanlagen",
+          "Fehlersuche an elektrischen Schaltkreisen und Sensoren nach Schaltplan",
+          "Dokumentation von Wartungsprotokollen im internen Instandhaltungssystem"
+        ],
+        "achievements": [
+          "Reduzierung ungeplanter Stillstandszeiten um 14 % im Jahr 2024"
+        ],
+        "sourceRef": "intake_profile"
+      }
+    ],
+    "furtherTraining": [
+      {
+        "id": "de_train_1",
+        "institution": "Goethe-Institut Jakarta",
+        "degree": "Deutsch-Intensivkurs B1–B2",
+        "startDate": "2025-01",
+        "endDate": "2026-02",
+        "status": "graduated",
+        "sourceRef": "intake_profile"
+      }
+    ],
+    "languages": [
+      {
+        "language": "Indonesisch",
+        "level": "Muttersprache",
+        "sourceRef": "intake_profile"
+      },
+      {
+        "language": "Deutsch",
+        "level": "B2 (Goethe-Zertifikat B2)",
+        "sourceRef": "intake_profile"
+      },
+      {
+        "language": "Englisch",
+        "level": "B1",
+        "sourceRef": "intake_profile"
+      }
+    ],
+    "skills": {
+      "technical": [
+        "SPS-Grundlagen (Siemens TIA Portal)",
+        "Schaltplanlesen",
+        "Messtechnik"
+      ],
+      "tools": [
+        "AutoCAD Electrical",
+        "Multimeter",
+        "MS Office"
+      ],
+      "soft": [
+        "Teamfähigkeit",
+        "Zuverlässigkeit"
+      ],
+      "other": []
+    },
+    "interests": [
+      "Robotik-Bastelprojekte",
+      "Ausdauersport"
+    ],
+    "target": {
+      "country": "germany",
+      "applicationType": "ausbildung",
+      "targetRole": "Ausbildung zum Mechatroniker",
+      "targetCompany": "Müller Automatisierungstechnik GmbH",
+      "targetCompanyAddress": "Industriestraße 24\n70565 Stuttgart\nDeutschland",
+      "motivationNotes": "Mit meinem abgeschlossenen Studium der Elektrotechnik, zweijähriger Praxiserfahrung in der Anlagenwartung und meinem Goethe-Zertifikat B2 möchte ich meine Kenntnisse im deutschen dualen Ausbildungssystem gezielt als Mechatroniker einbringen."
+    }
+  }
+}

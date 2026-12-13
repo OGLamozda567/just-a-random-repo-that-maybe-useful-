@@ -1,0 +1,122 @@
+{
+  "orderId": "ORD-SAMPLE-JP-001",
+  "documentType": "shokumu_keirekisho",
+  "version": 2,
+  "passed": true,
+  "criticalFailures": 0,
+  "warnings": 0,
+  "checks": [
+    {
+      "name": "page_count",
+      "passed": true,
+      "severity": "critical",
+      "details": "PDF has 2 page(s); pack limit is 3."
+    },
+    {
+      "name": "page_size",
+      "passed": true,
+      "severity": "critical",
+      "details": "Expected A4, got A4 (209.9x297mm)."
+    },
+    {
+      "name": "fonts_embedded",
+      "passed": true,
+      "severity": "critical",
+      "details": "Embedded fonts: AAAAAA+NotoSansJPThin-Bold, BAAAAA+NotoSansJPThin-Bold, CAAAAA+NotoSansJPThin-Bold, DAAAAA+NotoSansJPThin-Bold, EAAAAA+NotoSansJPThin-Regular, FAAAAA+NotoSansJPThin-Regular, GAAAAA+NotoSansJPThin-Regular, HAAAAA+NotoSansJPThin-Regular, IAAAAA+NotoSansJPThin-Regular, JAAAAA+NotoSansJPThin-Regular, KAAAAA+NotoSansJPThin-Regular, LAAAAA+NotoSansJPThin-Bold, MAAAAA+NotoSansJPThin-Bold, NAAAAA+NotoSansJPThin-Bold, OAAAAA+NotoSansJPThin-Regular, PAAAAA+NotoSansJPThin-Regular, QAAAAA+NotoSansJPThin-Regular, RAAAAA+NotoSansJPThin-Regular, SAAAAA+NotoSansJPThin-Regular, TAAAAA+NotoSansJPThin-Regular, UAAAAA+NotoSansJPThin-Regular, VAAAAA+NotoSansJPThin-Regular, WAAAAA+NotoSansJPThin-Regular, XAAAAA+NotoSansJPThin-Bold, YAAAAA+NotoSansJPThin-Bold, ZAAAAA+NotoSansJPThin-Regular, ABAAAA+NotoSansJPThin-Regular, BBAAAA+NotoSansJPThin-Regular, CBAAAA+NotoSansJPThin-Regular, DBAAAA+NotoSansJPThin-Bold, EBAAAA+NotoSansJPThin-Bold, FBAAAA+NotoSansJPThin-Bold, GBAAAA+NotoSansJPThin-Bold, HBAAAA+NotoSansJPThin-Bold, IBAAAA+NotoSansJPThin-Regular, JBAAAA+NotoSansJPThin-Regular, KBAAAA+NotoSansJPThin-Regular, LBAAAA+NotoSansJPThin-Regular, MBAAAA+NotoSansJPThin-Bold, NBAAAA+NotoSansJPThin-Bold, OBAAAA+NotoSansJPThin-Regular, PBAAAA+NotoSansJPThin-Regular, QBAAAA+NotoSansJPThin-Bold, RBAAAA+NotoSansJPThin-Bold, SBAAAA+NotoSansJPThin-Regular, TBAAAA+NotoSansJPThin-Regular"
+    },
+    {
+      "name": "pdf_text_layer_and_cjk",
+      "passed": true,
+      "severity": "critical",
+      "details": "Extracted 1089 chars cleanly with selectable text layer."
+    },
+    {
+      "name": "docx_valid_and_matches_pdf",
+      "passed": true,
+      "severity": "critical",
+      "details": "DOCX OOXML valid=true, extracted 619 chars, token parity with PDF=98.6%."
+    },
+    {
+      "name": "no_placeholder_or_indonesian_leak",
+      "passed": true,
+      "severity": "critical",
+      "details": "No placeholder or leftover Indonesian labels detected."
+    },
+    {
+      "name": "timeline_audit",
+      "passed": true,
+      "severity": "info",
+      "details": "Chronology, gaps, and overlaps clean."
+    },
+    {
+      "name": "fact_lock_audit",
+      "passed": true,
+      "severity": "info",
+      "details": "All 7 claims traced to intake data."
+    },
+    {
+      "name": "page_thumbnails_generated",
+      "passed": true,
+      "severity": "warning",
+      "details": "Generated 2 PNG preview(s) in data/orders/ORD-SAMPLE-JP-001/qa/previews."
+    }
+  ],
+  "pageCount": 2,
+  "expectedPageSize": "A4",
+  "actualPageSize": "A4",
+  "embeddedFonts": [
+    "AAAAAA+NotoSansJPThin-Bold",
+    "BAAAAA+NotoSansJPThin-Bold",
+    "CAAAAA+NotoSansJPThin-Bold",
+    "DAAAAA+NotoSansJPThin-Bold",
+    "EAAAAA+NotoSansJPThin-Regular",
+    "FAAAAA+NotoSansJPThin-Regular",
+    "GAAAAA+NotoSansJPThin-Regular",
+    "HAAAAA+NotoSansJPThin-Regular",
+    "IAAAAA+NotoSansJPThin-Regular",
+    "JAAAAA+NotoSansJPThin-Regular",
+    "KAAAAA+NotoSansJPThin-Regular",
+    "LAAAAA+NotoSansJPThin-Bold",
+    "MAAAAA+NotoSansJPThin-Bold",
+    "NAAAAA+NotoSansJPThin-Bold",
+    "OAAAAA+NotoSansJPThin-Regular",
+    "PAAAAA+NotoSansJPThin-Regular",
+    "QAAAAA+NotoSansJPThin-Regular",
+    "RAAAAA+NotoSansJPThin-Regular",
+    "SAAAAA+NotoSansJPThin-Regular",
+    "TAAAAA+NotoSansJPThin-Regular",
+    "UAAAAA+NotoSansJPThin-Regular",
+    "VAAAAA+NotoSansJPThin-Regular",
+    "WAAAAA+NotoSansJPThin-Regular",
+    "XAAAAA+NotoSansJPThin-Bold",
+    "YAAAAA+NotoSansJPThin-Bold",
+    "ZAAAAA+NotoSansJPThin-Regular",
+    "ABAAAA+NotoSansJPThin-Regular",
+    "BBAAAA+NotoSansJPThin-Regular",
+    "CBAAAA+NotoSansJPThin-Regular",
+    "DBAAAA+NotoSansJPThin-Bold",
+    "EBAAAA+NotoSansJPThin-Bold",
+    "FBAAAA+NotoSansJPThin-Bold",
+    "GBAAAA+NotoSansJPThin-Bold",
+    "HBAAAA+NotoSansJPThin-Bold",
+    "IBAAAA+NotoSansJPThin-Regular",
+    "JBAAAA+NotoSansJPThin-Regular",
+    "KBAAAA+NotoSansJPThin-Regular",
+    "LBAAAA+NotoSansJPThin-Regular",
+    "MBAAAA+NotoSansJPThin-Bold",
+    "NBAAAA+NotoSansJPThin-Bold",
+    "OBAAAA+NotoSansJPThin-Regular",
+    "PBAAAA+NotoSansJPThin-Regular",
+    "QBAAAA+NotoSansJPThin-Bold",
+    "RBAAAA+NotoSansJPThin-Bold",
+    "SBAAAA+NotoSansJPThin-Regular",
+    "TBAAAA+NotoSansJPThin-Regular"
+  ],
+  "extractedTextSample": "職   務 経   歴   書 2026 年 12 月 15 日 現 在 氏 名： Andi Pratama ■   職 務 要約 これまで 自 動 車 整 備 士 （定 期 点 検 担 当 ） ‧ シニア 整 備 士 に 従 事 し、 定 期 点 検 ‧ 車 検 整 備 ‧ OBD-II 故 障 診 断 ‧ ブレー キ ‧ 足 回 り 整 備 のスキルを 培 ってまいりました。 ■   職 務経 歴 PT Nusantara Motor Bandung   2016 年 7 月   〜   2021 年 3 月 事 業 内 容 ：自 動 車 販 売 ‧ 整 備 業   ／   職 種 ：自 動 車 整 備 士 （定 期 点 検 担 当 ）   ／   雇 用 形 態 ： 正社 員 【 主 な 担 当 業 務 】 乗 用 車 の 定 期 点 検 およびオイル ‧ ブレーキ 部品 の 交 換",
+  "thumbnailPaths": [
+    "/app/applet/data/orders/ORD-SAMPLE-JP-001/qa/previews/shokumu_keirekisho_v2_page_1.png",
+    "/app/applet/data/orders/ORD-SAMPLE-JP-001/qa/previews/shokumu_keirekisho_v2_page_2.png"
+  ],
+  "untracedStatements": [],
+  "checkedAt": "2026-12-13T06:18:40.680Z"
+}

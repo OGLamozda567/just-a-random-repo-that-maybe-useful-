@@ -1,0 +1,6 @@
+{
+  "name": "CV Production Workbench",
+  "description": "Local-first CLI and operator review workbench for producing standards-compliant international CVs (Japan, South Korea, Germany, English) from Indonesian client intake.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

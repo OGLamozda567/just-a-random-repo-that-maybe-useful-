@@ -1,0 +1,103 @@
+{
+  "country": "japan",
+  "documentType": "shokumu_keirekisho",
+  "promptVersion": "jp-shokumu-v1.0",
+  "generatedAt": "2026-12-13T06:18:37.437Z",
+  "aiMode": "no_ai",
+  "content": {
+    "submissionDateIso": "2026-12-15",
+    "fullName": "Andi Pratama",
+    "summary": "これまで自動車整備士（定期点検担当）・シニア整備士に従事し、定期点検・車検整備・OBD-II故障診断・ブレーキ・足回り整備のスキルを培ってまいりました。",
+    "workHistory": [
+      {
+        "company": "PT Nusantara Motor Bandung",
+        "industry": "自動車販売・整備業",
+        "period": "2016年7月 〜 2021年3月",
+        "role": "自動車整備士（定期点検担当）",
+        "employmentType": "正社員",
+        "duties": [
+          "乗用車の定期点検およびオイル・ブレーキ部品の交換作業",
+          "OBD-II診断機を用いた故障診断および整備記録の作成"
+        ],
+        "achievements": [
+          "月平均85台の定期点検を無事故で完了"
+        ]
+      },
+      {
+        "company": "PT Karya Jaya Otomotif",
+        "industry": "自動車整備・車検サービス",
+        "period": "2021年4月 〜 現在",
+        "role": "シニア整備士",
+        "employmentType": "正社員",
+        "duties": [
+          "エンジン・ブレーキ系統の分解整備および納車前最終検査",
+          "新人整備士3名への安全作業手順指導"
+        ],
+        "achievements": [
+          "再整備率を前年比18%削減"
+        ]
+      }
+    ],
+    "skillsAndTools": [
+      "定期点検・車検整備",
+      "OBD-II故障診断",
+      "ブレーキ・足回り整備",
+      "OBD-IIスキャナー",
+      "油圧リフト",
+      "トルクレンチ"
+    ],
+    "languages": [
+      "日本語：JLPT N4",
+      "インドネシア語：母国語"
+    ],
+    "qualifications": [
+      "特定技能1号 自動車整備分野 評価試験（2025年2月）"
+    ],
+    "selfPr": "8年以上の自動車整備実務経験と特定技能試験合格で培った知識を活かし、日本の高い安全基準のもとで貴社の整備品質向上に貢献したく志望いたしました。"
+  },
+  "sourceTrace": [
+    {
+      "targetField": "identity",
+      "claimText": "Andi Pratama",
+      "sourceRef": "order_metadata.customerName",
+      "verified": true
+    },
+    {
+      "targetField": "education[0]",
+      "claimText": "インドネシア国立第2バンドン職業高等学校（SMK Negeri 2 Bandung） (2013-07 - 2016-05)",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "work[0]",
+      "claimText": "PT Nusantara Motor Bandung - 自動車整備士（定期点検担当） (2016-07 - 2021-03)",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "work[1]",
+      "claimText": "PT Karya Jaya Otomotif - シニア整備士 (2021-04 - present)",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "languages[0]",
+      "claimText": "Japanese: JLPT N4",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    },
+    {
+      "targetField": "languages[1]",
+      "claimText": "Indonesian: Native",
+      "sourceRef": "profile",
+      "verified": true
+    },
+    {
+      "targetField": "certifications[0]",
+      "claimText": "特定技能1号 自動車整備分野 評価試験",
+      "sourceRef": "old_cv.docx",
+      "verified": true
+    }
+  ],
+  "inferredFlags": []
+}
